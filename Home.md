@@ -152,3 +152,5 @@ More font types: monospace, cursive, fantasy ...
 `text-decoration: underline`: underlines text
 
 ***Layout***
+
+<img width="389" height="280" alt="CSS box model" src="https://github.com/user-attachments/assets/2c2a4648-cc48-4fa5-b959-a2894f97677d" />
