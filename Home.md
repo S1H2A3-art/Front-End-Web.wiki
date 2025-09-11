@@ -153,4 +153,51 @@ More font types: monospace, cursive, fantasy ...
 
 ***Layout***
 
+Style a group of objects using the following tags:
+
+`<span> ... </span>`: select all the texts within its scope
+
+`<div> ... </div>`: select all the elements within its scope and group them as a block
+
+Assign the div tag a unique id to select that specific block of elements. Change the length or the width of that block in CSS:
+
+```
+#unique_id{
+    width: x%;                          //precentage of the window width
+    height: x units;
+    overflow: visible/hidden/auto       //determines the visibility of elements that lie beyond the block area. Setting it to auto creates a scroll bar if there is an overflow
+    overflow-x/overflow-y: visible/...  //controls overflow in only the x or y dimensions
+}
+```
+
+Every element in HTML is considered as a box that consists of 4 parts as illustrated in the diagram below:
+
 <img width="389" height="280" alt="CSS box model" src="https://github.com/user-attachments/assets/2c2a4648-cc48-4fa5-b959-a2894f97677d" />
+
+Change the box properties of any element in CSS code:
+
+```
+selector{
+    margin-left/...: x px/auto                                                                              //set to auto to center the box on the webpage
+    border-left/...: x px(border thickness) solid/ridge/dotted/etc(border style) rgb(r,g,b)(border color)
+    padding-left/...: x px                                                                                  //space between the content and the border
+}
+```
+
+Use the position property to move elements around. 
+
+`top/left/...: x px;`
+
+There are three modes to position an element:
+
+`position: relative;`: position the element in its default position but offset it through the top/left/... properties
+
+`position: absolute;`: position the element with the exact coordinates as specified through the top/left/... properties on the webpage
+
+`position: fixed;`: position the element with the exact coordinates as specified through the top/left/... properties on the window
+
+Additionally, you can wrap/unwrap an element around another element/the border with the following properties:
+
+`float: left/right/...;`: wrap element around other elements/the border in the specified direction
+
+`clear: both/left/right;`: unwrap element around other elements/the border in the specified direction
