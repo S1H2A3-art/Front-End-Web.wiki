@@ -1,5 +1,3 @@
-# Learning Log
-
 ## Glossary
 ### Web Basics
 - **Web:** connected computers that have websites
