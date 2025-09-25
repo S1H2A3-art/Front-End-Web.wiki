@@ -1,5 +1,5 @@
 # Webpage
-<img width="1352" height="763" alt="Screenshot 2025-09-25 at 14 58 05" src="https://github.com/user-attachments/assets/0542025a-53a4-4936-8e25-1259ea64f06f" />
+<img width="1352" alt="Screenshot 2025-09-25 at 14 58 05" src="https://github.com/user-attachments/assets/0542025a-53a4-4936-8e25-1259ea64f06f" />
 
 ## HTML Code
 
