@@ -1,0 +1,24 @@
+This week, rather than completing the textbook exercises, I decided to continue working on my portfolio website, which I submitted as my midterm project, applying my new understanding of JavaScript, HTML, and CSS. My rationale behind this decision is that I learn much better when I have a concrete task to complete, and especially when that task is motivated by a lot of passion and interest. I still read the textbook chapters since I find them to be extremely helpful(especially when they introduce functions that traverse through arrays: reduce(), map(), and filter() to help modulate the code). Since the navigation system was already functionally complete, I didn't update it except for a few minor aesthetic adjustments(adding a gradient filter to the background, drawing the concept nodes as spheres, etc). Instead, I aimed to develop a fully functioning archive page and a standard algorithm to semi-automate the process of webpages that display the specific project and its documentation.
+
+Link to archive page: https://s1h2a3-art.github.io/Front-End-Web/Midterm/Archive_Page/Archive.html
+
+My objective behind designing the archive page is simple: to provide an alternative to the navigator that is less complex and layered and more simple and one-dimensionally displayable. This simply involved extracting the basic information(date, title, genre, concepts) of each project and displaying it one by one according to some HTML and CSS formatting via a for loop. The concept tags link to the navigator page while carrying the name of the concept in the query string. This way, the navigator knows the concept to focus on from the concept tag accessed on the archive page. There are still many areas for improvement and completion that weren't implemented due to restrictions on time:
+
+- search box
+- sorting methods and filters based on date, genre, and concept tags
+- separate content into multiple pages to reduce performance issues
+- aesthetic issues(considerations for font choice, better user experience, more effective visual communication)
+
+Completed project pages: 
+- (ml5 project)https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/Aristotle_vs_Giant_Robot_Octopuses/index.html?project=Aristotle%20vs%20Giant%20Robot%20Octopuses
+- (an opinion essay)https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/One_Thousand_Years_Dawn/index.html?project=One%20Thousand%20Years%20Dawn
+- (my first JS project)https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/Self_Portrait/index.html?project=Self%20Portrait
+- (WEBGL project)https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/Solar_System/index.html?project=Solar%20System
+- (more WEBGL project) https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/Random_Planet_Destruction_Simulator/index.html?project=Random%20Planet%20Destruction%20Simulator
+- (video is not uploaded to GitHub repository because the file is too large) https://s1h2a3-art.github.io/Front-End-Web/Midterm/Projects/Project_Pages/Zero_Gravity_Theatre:_The_Brothers_Karamazov/index.html?project=Zero%20Gravity%20Theatre%3A%20The%20Brothers%20Karamazov
+
+Each project page is stored in a different folder inside the large Project_Pages folder. They generally include an index.html, assets that the project or the documentation uses, and the JavaScript file/files of the project itself, including the execution of functions that are universal to all project pages. There are three universal project page functions: goBack(), which allows the user to return to the page where they accessed the project page from, displayBasicInformation(), which displays the information of the project at the top of the webpage, and toggleShow(), which allows the user to pause the project if it is a JavaScript project(if the project uses WEBGL, the function will make the canvas uninteractive, so it doesn't disrupt scrolling or any mouse activity on top of the canvas area). The HTML structure of a project page usually begins with a return button that takes the user to the previous page through goBack()function, the basic information output by displayBasicInformation(), a control hint div that instructs users on how to interact with a project, a project container div that hosts any JavaScript project, and the documentation of the project, which includes text, images, code, audio, video, etc. Even though the outline of the template for a functioning project page is mostly established, there are still numerous areas for optimization:
+
+- Add a user-friendly loading screen, as it takes some time for certain larger projects to load
+- Change the size of JavaScript canvases based on the dimensions of the window
+- Create HTML classes like imagegallery, code blocks, instruction manual, etc, to modulate these elements so that they can be easily added to a new project page
